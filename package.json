@@ -1,0 +1,34 @@
+{
+  "name": "veata",
+  "version": "1.0.0",
+  "description": "基于Vue3的web组件库",
+  "main": "dist/veata.umd.cjs",
+  "module": "dist/veata.es.js",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mateboys/Veata.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mateboys/Veata/issues"
+  },
+  "homepage": "https://github.com/mateboys/Veata#readme",
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.3"
+  },
+  "dependencies": {
+    "vue": "^3.5.20"
+  }
+}

@@ -1,0 +1,9 @@
+/* 2025-08-26 */
+:root {
+  --veata-radius: 6px;
+  --veata-primary: #3b82f6;
+}
+
+* { box-sizing: border-box; }
+
+

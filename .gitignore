@@ -1,0 +1,12 @@
+# 2025-08-26
+# Dependencies
+node_modules/
+
+# Build outputs (optional)
+dist/
+
+# System files (optional)
+.DS_Store
+*.log
+
+
